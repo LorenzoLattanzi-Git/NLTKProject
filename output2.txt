@@ -1,0 +1,470 @@
+PROGRAMMA 2
+
+
+
+I 20 bigrammi del file trump.txt  con prob. condizionata massima
+
+(('No', ','), 1.0)
+(('couldn', '’'), 1.0)
+(('Thank', 'you'), 1.0)
+(('Wisconsin', ','), 1.0)
+(('don', '’'), 1.0)
+(('want', 'to'), 1.0)
+(('New', 'York'), 1.0)
+(('worry', 'about'), 1.0)
+(('didn', '’'), 1.0)
+(('look', 'at'), 1.0)
+(('United', 'States'), 1.0)
+(('Coast', 'Guard'), 1.0)
+(('November', '3rd'), 0.8333333333333334)
+(('greatest', 'Mayor'), 0.8)
+(('whether', 'they'), 0.75)
+(('appreciate', 'it'), 0.75)
+(('voted', '.'), 0.75)
+(('world', 'is'), 0.75)
+(('Space', 'Force'), 0.75)
+(('weird', 'to'), 0.75)
+
+I 20 bigrammi del file biden.txt  con prob. condizionata massima
+
+(('able', 'to'), 1.0)
+(('aren', '’'), 1.0)
+(('don', '’'), 1.0)
+(('United', 'States'), 1.0)
+(('end', 'of'), 1.0)
+(('continue', 'to'), 1.0)
+(('going', 'to'), 0.9722222222222222)
+(('It', '’'), 0.8333333333333334)
+(('wear', 'a'), 0.8)
+(('national', 'security'), 0.8)
+(('there', '’'), 0.8)
+(('part', 'of'), 0.8)
+(('Department', 'of'), 0.75)
+(('plan', 'to'), 0.75)
+(('Harris', 'and'), 0.7142857142857143)
+(('across', 'the'), 0.6666666666666666)
+(('health', 'and'), 0.6666666666666666)
+(('from', 'the'), 0.65)
+(('need', 'to'), 0.631578947368421)
+(('if', 'we'), 0.6)
+
+--------------------------------------------------
+
+I 20 bigrammi del file trump.txt  con prob. conngiunta massima
+
+((',', 'and'), 0.0082)
+(('’', 's'), 0.008)
+(('’', 're'), 0.007)
+(('.', 'And'), 0.006999999999999999)
+(('’', 't'), 0.005999999999999999)
+(('.', 'We'), 0.004999999999999999)
+(('.', 'They'), 0.004399999999999999)
+(('of', 'the'), 0.004200000000000001)
+(('in', 'the'), 0.004000000000000001)
+((',', 'but'), 0.0032)
+(('.', 'I'), 0.0029999999999999996)
+(('it', '’'), 0.0028)
+(('want', 'to'), 0.0028)
+(('.', 'This'), 0.0027999999999999995)
+(('we', 'have'), 0.0026)
+(('.', 'You'), 0.0026)
+(('they', 'were'), 0.0026)
+((',', '“'), 0.0026)
+(('.', 'It'), 0.0026)
+(('and', 'we'), 0.0024)
+
+I 20 bigrammi del file trump.txt  con prob. congiunta massima
+
+(('’', 's'), 0.010199999999999999)
+(('’', 're'), 0.0084)
+(('.', 'We'), 0.008)
+(('we', '’'), 0.007400000000000001)
+(('of', 'the'), 0.007200000000000001)
+(('going', 'to'), 0.007)
+(('.', 'And'), 0.004399999999999999)
+(('We', '’'), 0.004200000000000001)
+(('in', 'the'), 0.0038)
+((',', 'we'), 0.0038)
+(('and', 'the'), 0.0034)
+(('of', 'our'), 0.0034)
+(('.', 'I'), 0.0031999999999999997)
+(('re', 'going'), 0.0031999999999999997)
+(('’', 've'), 0.003)
+(('it', '’'), 0.0028000000000000004)
+((',', 'the'), 0.0028)
+(('from', 'the'), 0.0026000000000000003)
+((',', 'and'), 0.0026)
+(('I', '’'), 0.0026)
+
+--------------------------------------------------
+
+I 20 bigrammi del file trump.txt  con LMI massima
+(('’', 's'), 211.96110771109133)
+(('’', 're'), 185.46596924720492)
+(('’', 't'), 158.9708307833185)
+(('.', 'And'), 145.32908583774966)
+((',', 'and'), 106.90234626002609)
+(('.', 'We'), 101.72328029413451)
+(('.', 'They'), 90.35177936321682)
+(('want', 'to'), 74.83277023894294)
+(('our', 'country'), 66.18914615321765)
+(('a', 'lot'), 65.91482145625606)
+(('’', 've'), 63.5883323133274)
+((',', 'but'), 63.00605260947524)
+(('I', 'want'), 62.17323051658052)
+(('they', 'were'), 61.15078252219133)
+(('we', 'have'), 59.69707302065876)
+(('This', 'is'), 59.67588781508836)
+(('in', 'the'), 56.44087897990906)
+(('.', 'This'), 55.33250834797734)
+(('.', 'It'), 55.02158927262738)
+(('of', 'the'), 54.52232484041334)
+
+I 20 bigrammi del file trump.txt  con LMI massima
+(('’', 's'), 263.0798974928286)
+(('’', 're'), 216.6540332293883)
+(('.', 'We'), 181.7891735095138)
+(('going', 'to'), 160.11257685782127)
+(('we', '’'), 138.32546600169147)
+(('.', 'And'), 100.76777144430845)
+(('of', 'the'), 93.46185741117561)
+(('re', 'going'), 91.60751928525403)
+(('We', '’'), 88.05709039606835)
+(('’', 've'), 77.37644043906724)
+(('American', 'people'), 63.43421800368654)
+(('’', 't'), 61.9011523512538)
+(('of', 'our'), 57.06857571377157)
+(('.', 'It'), 54.964238969622805)
+(('’', 'll'), 51.58429362604483)
+(('it', '’'), 50.515251920616045)
+(('United', 'States'), 49.82892142331043)
+(('It', '’'), 48.953949567706886)
+(('from', 'the'), 48.56132664812381)
+(('in', 'the'), 47.43118387438761)
+
+--------------------------------------------------
+
+la frase del file trump.txt con probabilità più alta:
+
+This may be the most important speech I’ve ever made.
+con probabilità di: 1.7732396355497696e-42
+
+--------------------------------------------------
+
+la frase del file biden.txt con probabilità più alta:
+
+Just look at what has happened since yesterday.
+con probabilità di: 2.6456108873044987e-83
+
+--------------------------------------------------
+
+I 20 bigrammi aggettivo-sostantivo più frequenti del file trump.txt
+
+(('’', 'JJ'), ('t', 'NN')) 		 freq: 15
+(('more', 'JJR'), ('votes', 'NNS')) 		 freq: 4
+(('greatest', 'JJS'), ('Mayor', 'NN')) 		 freq: 4
+(('many', 'JJ'), ('cases', 'NNS')) 		 freq: 3
+(('whole', 'JJ'), ('world', 'NN')) 		 freq: 3
+(('tremendous', 'JJ'), ('service', 'NN')) 		 freq: 3
+(('’', 'JJ'), ('t', 'NNS')) 		 freq: 2
+(('other', 'JJ'), ('words', 'NNS')) 		 freq: 2
+(('terrible', 'JJ'), ('thing', 'NN')) 		 freq: 2
+(('American', 'JJ'), ('people', 'NNS')) 		 freq: 2
+(('horrible', 'JJ'), ('things', 'NNS')) 		 freq: 2
+(('dead', 'JJ'), ('people', 'NNS')) 		 freq: 2
+(('good', 'JJ'), ('things', 'NNS')) 		 freq: 2
+(('new', 'JJ'), ('branch', 'NN')) 		 freq: 2
+(('important', 'JJ'), ('speech', 'NN')) 		 freq: 1
+(('tremendous', 'JJ'), ('voter', 'NN')) 		 freq: 1
+(('bad', 'JJ'), ('things', 'NNS')) 		 freq: 1
+(('ridiculous', 'JJ'), ('period', 'NN')) 		 freq: 1
+(('greatest', 'JJS'), ('privilege', 'NN')) 		 freq: 1
+(('higher', 'JJR'), ('duty', 'NN')) 		 freq: 1
+
+--------------------------------------------------
+
+I 20 bigrammi aggettivo-sostantivo più frequenti del file biden.txt
+
+(('American', 'JJ'), ('people', 'NNS')) 		 freq: 9
+(('’', 'JJ'), ('t', 'NN')) 		 freq: 6
+(('national', 'JJ'), ('security', 'NN')) 		 freq: 4
+(('more', 'JJR'), ('time', 'NN')) 		 freq: 3
+(('few', 'JJ'), ('weeks', 'NNS')) 		 freq: 3
+(('’', 'JJ'), ('t', 'NNS')) 		 freq: 2
+(('public', 'JJ'), ('health', 'NN')) 		 freq: 2
+(('single', 'JJ'), ('day', 'NN')) 		 freq: 2
+(('strong', 'JJ'), ('disagreements', 'NNS')) 		 freq: 2
+(('next', 'JJ'), ('year', 'NN')) 		 freq: 2
+(('grim', 'JJ'), ('milestone', 'NN')) 		 freq: 2
+(('few', 'JJ'), ('days', 'NNS')) 		 freq: 2
+(('right', 'JJ'), ('direction', 'NN')) 		 freq: 2
+(('protective', 'JJ'), ('gear', 'NN')) 		 freq: 2
+(('federal', 'JJ'), ('government', 'NN')) 		 freq: 2
+(('huge', 'JJ'), ('difference', 'NN')) 		 freq: 2
+(('more', 'JJR'), ('funding', 'NN')) 		 freq: 2
+(('protective', 'JJ'), ('equipment', 'NN')) 		 freq: 2
+(('political', 'JJ'), ('leadership', 'NN')) 		 freq: 2
+(('foreign', 'JJ'), ('policy', 'NN')) 		 freq: 2
+
+--------------------------------------------------
+
+I 20 bigrammi sostantivo-verbo più frequenti del file trump.txt
+
+(('election', 'NN'), ('was', 'VBD')) 		 freq: 5
+(('ballot', 'NN'), ('is', 'VBZ')) 		 freq: 4
+(('things', 'NNS'), ('happened', 'VBD')) 		 freq: 3
+(('world', 'NN'), ('is', 'VBZ')) 		 freq: 3
+(('t', 'NN'), ('want', 'VBP')) 		 freq: 3
+(('election', 'NN'), ('is', 'VBZ')) 		 freq: 2
+(('t', 'NN'), ('know', 'VBP')) 		 freq: 2
+(('building', 'NN'), ('was', 'VBD')) 		 freq: 2
+(('t', 'NN'), ('see', 'VBP')) 		 freq: 2
+(('Nobody', 'NN'), ('thought', 'VBD')) 		 freq: 2
+(('opponent', 'NN'), ('was', 'VBD')) 		 freq: 1
+(('t', 'NNS'), ('need', 'VBP')) 		 freq: 1
+(('outcome', 'NN'), ('was', 'VBD')) 		 freq: 1
+(('states', 'NNS'), ('were', 'VBD')) 		 freq: 1
+(('machine', 'NN'), ('engages', 'VBZ')) 		 freq: 1
+(('year', 'NN'), ('was', 'VBD')) 		 freq: 1
+(('ballots', 'NNS'), ('sent', 'VBN')) 		 freq: 1
+(('legislatures', 'NNS'), ('involved', 'VBN')) 		 freq: 1
+(('individuals', 'NNS'), ('had', 'VBD')) 		 freq: 1
+(('absentee', 'NN'), ('balloting', 'VBG')) 		 freq: 1
+
+-----
+
+I 20 bigrammi sostantivo-verbo più frequenti del file biden.txt
+
+(('t', 'NNS'), ('have', 'VBP')) 		 freq: 2
+(('disagreements', 'NNS'), ('are', 'VBP')) 		 freq: 2
+(('vaccines', 'NNS'), ('are', 'VBP')) 		 freq: 2
+(('numbers', 'NNS'), ('tell', 'VBP')) 		 freq: 1
+(('ticket', 'NN'), ('has', 'VBZ')) 		 freq: 1
+(('total', 'NN'), ('is', 'VBZ')) 		 freq: 1
+(('tallies', 'NNS'), ('aren', 'VBP')) 		 freq: 1
+(('hour', 'NN'), ('is', 'VBZ')) 		 freq: 1
+(('religions', 'NNS'), ('chose', 'VBP')) 		 freq: 1
+(('people', 'NNS'), ('spoke', 'VBD')) 		 freq: 1
+(('work', 'NN'), ('done', 'VBN')) 		 freq: 1
+(('country', 'NN'), ('is', 'VBZ')) 		 freq: 1
+(('cases', 'NNS'), ('are', 'VBP')) 		 freq: 1
+(('toll', 'NN'), ('is', 'VBZ')) 		 freq: 1
+(('lives', 'NNS'), ('lost', 'VBN')) 		 freq: 1
+(('families', 'NNS'), ('have', 'VBP')) 		 freq: 1
+(('hearts', 'NNS'), ('break', 'VB')) 		 freq: 1
+(('t', 'NNS'), ('save', 'VBP')) 		 freq: 1
+(('lives', 'NNS'), ('lost', 'VBD')) 		 freq: 1
+(('recovery', 'NN'), ('is', 'VBZ')) 		 freq: 1
+
+--------------------------------------------------
+
+stampo i primi 10 POS del file trump.txt con la relativa frequenza:
+
+	 NN -----frequenza: 498
+	 IN -----frequenza: 480
+	 DT -----frequenza: 404
+	 PRP -----frequenza: 380
+	 JJ -----frequenza: 298
+	 , -----frequenza: 290
+	 NNP -----frequenza: 283
+	 NNS -----frequenza: 276
+	 . -----frequenza: 270
+	 RB -----frequenza: 267
+
+--------------------------------------------------
+
+Stampa i primi 20 sostantivi e i primi 20 verbi più frequenti  del file trump.txt con frequenza:
+
+
+primi 20 sostantivi in ordine di frequenza	
+
+token: election 	POS: NN 	frequenza: 29
+token: people 	POS: NNS 	frequenza: 26
+token: t 	POS: NN 	frequenza: 20
+token: votes 	POS: NNS 	frequenza: 16
+token: ballots 	POS: NNS 	frequenza: 14
+token: lot 	POS: NN 	frequenza: 12
+token: country 	POS: NN 	frequenza: 11
+token: things 	POS: NNS 	frequenza: 10
+token: years 	POS: NNS 	frequenza: 10
+token: ballot 	POS: NN 	frequenza: 8
+token: state 	POS: NN 	frequenza: 8
+token: fraud 	POS: NN 	frequenza: 7
+token: months 	POS: NNS 	frequenza: 7
+token: ” 	POS: NN 	frequenza: 7
+token: way 	POS: NN 	frequenza: 7
+token: voter 	POS: NN 	frequenza: 6
+token: states 	POS: NNS 	frequenza: 6
+token: voters 	POS: NNS 	frequenza: 6
+token: bill 	POS: NN 	frequenza: 6
+token: everybody 	POS: NN 	frequenza: 6
+
+primi 20 verbi in ordine di frequenza	
+
+token: ’ 	POS: VBP 	frequenza: 53
+token: is 	POS: VBZ 	frequenza: 47
+token: were 	POS: VBD 	frequenza: 43
+token: have 	POS: VBP 	frequenza: 38
+token: was 	POS: VBD 	frequenza: 33
+token: are 	POS: VBP 	frequenza: 24
+token: ’ 	POS: VBZ 	frequenza: 16
+token: got 	POS: VBD 	frequenza: 15
+token: be 	POS: VB 	frequenza: 14
+token: want 	POS: VBP 	frequenza: 14
+token: had 	POS: VBD 	frequenza: 14
+token: happened 	POS: VBD 	frequenza: 13
+token: s 	POS: VBD 	frequenza: 13
+token: said 	POS: VBD 	frequenza: 12
+token: have 	POS: VB 	frequenza: 11
+token: going 	POS: VBG 	frequenza: 11
+token: re 	POS: VB 	frequenza: 10
+token: being 	POS: VBG 	frequenza: 9
+token: s 	POS: VBZ 	frequenza: 9
+token: doing 	POS: VBG 	frequenza: 9
+
+--------------------------------------------------
+
+stampo i primi 10 POS del file biden.txt con frequenza:
+
+	 NN -----frequenza: 595
+	 IN -----frequenza: 492
+	 DT -----frequenza: 445
+	 JJ -----frequenza: 359
+	 PRP -----frequenza: 323
+	 NNS -----frequenza: 320
+	 VB -----frequenza: 267
+	 RB -----frequenza: 243
+	 VBP -----frequenza: 234
+	 . -----frequenza: 209
+
+--------------------------------------------------
+
+Stampa i primi 20 sostantivi e i primi 20 verbi più frequenti del file biden.txt  con relativa frequenza:
+
+
+primi 20 sostantivi in ordine di frequenza	
+
+token: people 	POS: NNS 	frequenza: 20
+token: lives 	POS: NNS 	frequenza: 12
+token: nation 	POS: NN 	frequenza: 11
+token: administration 	POS: NN 	frequenza: 11
+token: day 	POS: NN 	frequenza: 10
+token: t 	POS: NN 	frequenza: 9
+token: time 	POS: NN 	frequenza: 9
+token: s 	POS: NN 	frequenza: 8
+token: weeks 	POS: NNS 	frequenza: 8
+token: world 	POS: NN 	frequenza: 8
+token: votes 	POS: NNS 	frequenza: 7
+token: things 	POS: NNS 	frequenza: 7
+token: years 	POS: NNS 	frequenza: 7
+token: country 	POS: NN 	frequenza: 7
+token: months 	POS: NNS 	frequenza: 7
+token: days 	POS: NNS 	frequenza: 7
+token: government 	POS: NN 	frequenza: 7
+token: mask 	POS: NN 	frequenza: 7
+token: health 	POS: NN 	frequenza: 6
+token: vaccine 	POS: NN 	frequenza: 6
+
+primi 20 verbi in ordine di frequenza	
+
+token: ’ 	POS: VBP 	frequenza: 75
+token: going 	POS: VBG 	frequenza: 36
+token: have 	POS: VBP 	frequenza: 33
+token: is 	POS: VBZ 	frequenza: 30
+token: are 	POS: VBP 	frequenza: 27
+token: ’ 	POS: VBZ 	frequenza: 24
+token: be 	POS: VB 	frequenza: 24
+token: need 	POS: VBP 	frequenza: 15
+token: get 	POS: VB 	frequenza: 14
+token: s 	POS: VBD 	frequenza: 12
+token: been 	POS: VBN 	frequenza: 12
+token: take 	POS: VB 	frequenza: 11
+token: make 	POS: VB 	frequenza: 11
+token: know 	POS: VBP 	frequenza: 10
+token: want 	POS: VBP 	frequenza: 9
+token: know 	POS: VB 	frequenza: 9
+token: do 	POS: VB 	frequenza: 9
+token: has 	POS: VBZ 	frequenza: 7
+token: done 	POS: VBN 	frequenza: 7
+token: s 	POS: VBZ 	frequenza: 7
+
+--------------------------------------------------
+
+Stampa i 20 NOMI PROPRI di PERSONA del file trump.txt  più frequenti:
+
+ Wisconsin 4
+ Michigan 3
+ Biden 2
+ States 2
+ Rudy 2
+ Space Force 2
+ Nobody 2
+ Milwaukee 1
+ Nevada 1
+ Minnesota 1
+ Costa Rica 1
+ El Salvador 1
+ Guatemala 1
+ Nicaragua 1
+ Trump 1
+
+--------------------------------------------------
+
+Stampa i 20 NOMI PROPRI di PERSONA del file biden.txt  più frequenti:
+
+ Harris 5
+ Trump 4
+ Look 3
+ Donald Trump 1
+ Michigan 1
+ Wisconsin 1
+ Senator Harris 1
+ Roosevelt 1
+ Critics 1
+ Fifth 1
+ Masking 1
+ Chris Christie 1
+ Trump Pence 1
+ Storms 1
+ Climate 1
+
+--------------------------------------------------
+
+Stampa i 15 NOMI PROPRI di LUOGO del file trump.txt  più frequenti:
+
+ United States 6
+ American 6
+ New York 4
+ Detroit 3
+ China 3
+ Pennsylvania 3
+ America 3
+ Kuwait 3
+ Wisconsin 2
+ Georgia 2
+ Americans 1
+ Atlanta 1
+ Democrat 1
+ California 1
+ Michigan 1
+
+--------------------------------------------------
+
+Stampa i 15 NOMI PROPRI di LUOGO del file biden.txt  più frequenti:
+
+ American 17
+ America 7
+ United States 5
+ China 4
+ Pennsylvania 3
+ Georgia 2
+ Arizona 2
+ Nevada 2
+ Nashville 2
+ Good 1
+ Americans 1
+ New 1
+ Latino 1
+ Native 1
+ Defense 1
+

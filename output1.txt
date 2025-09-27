@@ -1,0 +1,198 @@
+PROGRAMMA 1
+
+
+
+il file trump.txt è lungo 5000.0 token
+il file biden.txt è lungo 5000.0 token
+
+i due file hanno la stessa lunghezza in termini di token
+
+--------------------------------------------------
+
+frasi totali nel file trump.txt è pari a: 268.0
+frasi totali nel file biden.txt è pari a: 209.0
+
+il file trump.txt  contiene un numero  maggiore  di frasi rispetto al file biden.txt
+
+--------------------------------------------------
+
+lunghezza media delle parole in termini di caratteri: 4.123076923076923
+lunghezza media delle parole in termini di caratteri: 1.5144927536231885
+
+il file trump.txt  ha una lunghezza media per parola maggiore rispetto al file biden.txt
+
+--------------------------------------------------
+
+la lunghezza media delle frasi del file trump.txt è pari a: 18.65671641791045
+la lunghezza media delle frasi del file biden.txt è pari a: 23.923444976076556
+
+il file biden.txt  ha una lunghezza media delle frasi maggiore rispetto al file trump.txt
+
+--------------------------------------------------
+
+il file trump.txt ha un vocabolario che conta: 1158 type
+il file biden.txt ha un vocabolario che conta: 1269 type
+
+il vocabolario del file biden.txt  è più grande rispetto a quello file trump.txt
+
+
+--------------------------------------------------
+
+il corpus del file trump.txt ha una ricchezza lessicale, misurata in TTR di: 0.2316
+
+il corpus del file biden.txt ha una ricchezza lessicale, misurata in TTR di: 0.2538
+
+il file biden.txt  ha una richezza lessicale maggiore rispetto a quella del file trump.txt
+
+
+--------------------------------------------------
+
+la media dei sostantivi per frase del file trump.txt è pari a: 7.661538461538462
+la media dei sostantivi per frase  del file biden.txt è pari a: 4.311594202898551
+
+la media dei sostantivi per frase del file trump.txt  è maggiore rispetto a quella del file biden.txt
+
+
+--------------------------------------------------
+
+la media dei verbi per frase del file trump.txt è pari a: 2.4307692307692306
+la media dei verbi per frase  del file biden.txt è pari a: 1.934782608695652
+
+la media dei verbi per frase del file trump.txt  è maggiore rispetto a quella del file biden.txt
+
+
+--------------------------------------------------
+
+la densità lessicale del file trump.txt corrisponde a : 0.275
+la densità lessicale del file biden.txt corrisponde a : 0.3178462874511507
+
+la densità lessicale del file biden.txt  è maggiore rispetto a quella del file trump.txt
+
+
+--------------------------------------------------
+
+Distribuzione delle classi di frequenza V|1|,V|5|,V|10| del file trump.txt
+
+0 - 500
+
+dimensione della distribuzione degli hapax: 0.0
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+500 - 1000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+1000 - 1500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+1500 - 2000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+2000 - 2500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+2500 - 3000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+3000 - 3500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+3500 - 4000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+4000 - 4500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+4500 - 5000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+
+Distribuzione delle classi di frequenza V|1|,V|5|,V|10| del file biden.txt
+0 - 500
+
+dimensione della distribuzione degli hapax: 0.0
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+500 - 1000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+1000 - 1500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+1500 - 2000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+2000 - 2500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+2500 - 3000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+3000 - 3500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+3500 - 4000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+4000 - 4500
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+4500 - 5000
+
+dimensione della distribuzione degli hapax: 0.0002
+dimensione della  distribuzione della classe di frequenza 5: 0.0
+dimensione della distribuzione della classe di frequenza 10: 0.0
+
+
